@@ -24,6 +24,10 @@
 * Active(Register Button)
 * Overdue([Links of Documents](http://acrdshare/sites/tct/training/seminar/Documents/Forms/AllItems.aspx?RootFolder=%2fsites%2ftct%2ftraining%2fseminar%2fDocuments%2fWhat%20is%20Software%20Architecture&FolderCTID=&View=%7bE4BF866E-D2C0-4134-A905-DC8E76BBB0FF%7d), [Reviews/Survey](http://acrdshare/sites/tct/training/seminar/Lists/Sustainable%20Design%20Analysis%20%20Mike%20Sun/summary.aspx))
 
+**Brown Bag List**
+* Order by time
+* active和overdue的action不同, 用手势来简化UI，向左滑动，向右滑动
+
 **Brown Bag BBS**
 * Volunteer for a Brown Bag topic(用户可以主动提出想要share某些topic，其他用户可以表示感兴趣，管理员可以approve)
 * 用户提出想要听的topic，大家投票赞成
