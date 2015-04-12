@@ -1,5 +1,5 @@
 **Build up TCT social platform on mobile**
-* TCT aim? 
+* [TCT](http://acrdshare/sites/tct/training/seminar/Brown%20Bag%20Wiki/Home.aspx) aim?
 * Brownbag & Training?
 
 **Short term Needs**
