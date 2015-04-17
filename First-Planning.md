@@ -7,7 +7,7 @@ mockup, 细化workflow
 
 set up a server(NodeJS)
 
-** Authorization **
+**Authorization**
 
 OAuth 2.0, server & client
 ［Server Implementation using NodeJS］（http://stackoverflow.com/a/11300878/1039229） 
