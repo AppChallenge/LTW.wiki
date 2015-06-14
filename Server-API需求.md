@@ -1,3 +1,5 @@
+API Doc & Playground
+http://iratao-pretzel.daoapp.io/explorer/
 * Sign Up/Login
 
   `parameter: email, password`
