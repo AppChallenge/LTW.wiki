@@ -13,23 +13,15 @@ http://iratao-pretzel.daoapp.io/explorer/
 * 获取某个brownbag的详细信息
 
   `parameter: brownbag id`
-
-  `GET /board-brownbags`
 * 注册某个brownbag
 
   `parameter: brownbag id`
-  
-  `POST /brownbag-registrations`
 * 关注某个brownbag
 
   `parameter: brownbag id`
 * 取消注册某个brownbag
 
   `parameter: brownbag id`
-
-  `DELETE /brownbag-registrations/{id}`
 * 读取某个brownbag的评论
 
   `parameter: brownbag id`
-
-  `GET /brownbag-discussions/{id}/boardBrownbag`
