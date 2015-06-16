@@ -14,6 +14,7 @@ http://iratao-pretzel.daoapp.io/explorer/
 
   `parameter: brownbag id`
 
+  `GET /board-brownbags/get-brownbag-by-id`
 * 获取所有brownbag
   `GET /board-brownbags/list-brownbags`
 * 注册某个brownbag
